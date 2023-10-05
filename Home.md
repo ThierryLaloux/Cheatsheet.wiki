@@ -20,6 +20,7 @@
 - `netstat -lnptu` pour afficher des informations sur les interfaces, les routes et les connexions
 - **ping** : pour vérifier si une adresse IP est joignable
 - **route** : pour afficher/gérer la table de routage
+- **ssh** : pour établir des connexion sécurisé à distance
 - **traceroute** : pour suivre les paquet d'une adresse IP
 
 
